@@ -44,4 +44,4 @@ The platform uses Python/FastAPI, React/Vite, PostgreSQL, SQLAlchemy/Alembic, Op
 - Golden Valley Investment (formerly Atlantis Investment) · Junior Backend Developer · April to September 2023 (remote, project-based contract). Maintained a Tashkent real-estate company's existing Express.js/MongoDB backend: bug fixes, small features, JWT/session auth, file uploads and MongoDB indexes for search and pagination.
 - Chonnam National University · B.A. in International Trade. Taught entirely in Korean.
 
-[Portfolio & resumes](https://sean-kakhkhorov.site) · [Email](mailto:kakhkhorov97@gmail.com) · [KakaoTalk](http://qr.kakao.com/talk/5QImFOjS32KtvaTC9ro2dgB9hDE-)
+[Portfolio & resumes](https://sean-kakhkhorov.site) · [Email](mailto:kakhkhorov97@gmail.com) · 
