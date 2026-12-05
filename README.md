@@ -24,13 +24,8 @@ CreatorHub demonstrates transaction-backed retry protection, notification-worker
 
 CargoCheck remains an early build: bulk confirmation does not save pending field edits, and uploaded originals use ephemeral storage. Retrieval scores do not measure legal-answer accuracy. Sofiya’s live site uses demo stock and orders with test payments; the earlier React/Express version is preserved separately. The project repositories contain detailed architecture, setup and evaluation records.
 
-## More about Lexara
 
-**Collaborative project · Contributor**
 
-I worked on the FastAPI backend of this document Q&A platform: API endpoints, upload processing, database models and Alembic migrations. We pushed our shared work through my collaborator's account; this repository is a fork of [MakhmudSD/Lexara](https://github.com/MakhmudSD/Lexara).
-
-The platform uses Python/FastAPI, React/Vite, PostgreSQL, SQLAlchemy/Alembic, OpenAI, and pgvector with BM25/RRF retrieval. It organizes documents into workspaces and returns answers with source references.
 
 ## Demonstrated skills
 
